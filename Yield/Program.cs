@@ -4,9 +4,16 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        var numbers = GetNumbers();
+        //var numbers = GetNumbers();
+        //IEnumerator<int> enumerator = numbers.GetEnumerator();
 
-        foreach (var item in numbers)
+        //while (enumerator.MoveNext())
+        //{
+        //    var item = enumerator.Current;
+        //    Console.WriteLine(item);
+        //}
+
+        foreach (var item in GetNumbers())
         {
             Console.WriteLine(item);
         }
@@ -14,9 +21,9 @@ internal class Program
 
     private static IEnumerable<int> GetNumbers()
     {
-        return new List<int>() { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+         return new List<int>() { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
         // return new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
-        // new Stack<int
+        //return new Stack<int>();
         //return new Queue<int>();
     }
 
