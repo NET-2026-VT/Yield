@@ -12,8 +12,24 @@ internal class Program
         }
     }
 
-    public static IEnumerable<int> GetNumbers()
+    private static IEnumerable<int> GetNumbers()
     {
         return new List<int>() { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+        // return new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+        // new Stack<int
+        //return new Queue<int>();
+    }
+
+    private static IEnumerable<int> GetNumOrdinary()
+    {
+        var i = 0;
+        var res = new List<int>();
+
+        while (i < 10000000)
+        {
+            res.Add(i++);
+        }
+
+        return res;
     }
 }
